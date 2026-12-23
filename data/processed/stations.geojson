@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": "2026-12-22T22:45:51.535405+00:00",
+    "generated": "2026-12-23T04:53:03.169977+00:00",
     "source": "Pakshee Sample Fallback",
     "totalStations": 10,
     "activeStations": 10,
@@ -24,7 +24,7 @@
         "pm25": 142.0,
         "aqiCategory": "Very Poor",
         "aqiColor": "#e74c3c",
-        "lastUpdated": "2026-12-22T22:45:51.535358+00:00",
+        "lastUpdated": "2026-12-23T04:53:03.169924+00:00",
         "stale": false
       }
     },
@@ -44,7 +44,7 @@
         "pm25": 58.0,
         "aqiCategory": "Satisfactory",
         "aqiColor": "#a2d729",
-        "lastUpdated": "2026-12-22T22:45:51.535371+00:00",
+        "lastUpdated": "2026-12-23T04:53:03.169940+00:00",
         "stale": false
       }
     },
@@ -64,7 +64,7 @@
         "pm25": 42.0,
         "aqiCategory": "Satisfactory",
         "aqiColor": "#a2d729",
-        "lastUpdated": "2026-12-22T22:45:51.535375+00:00",
+        "lastUpdated": "2026-12-23T04:53:03.169944+00:00",
         "stale": false
       }
     },
@@ -84,7 +84,7 @@
         "pm25": 78.5,
         "aqiCategory": "Moderate",
         "aqiColor": "#f1c40f",
-        "lastUpdated": "2026-12-22T22:45:51.535378+00:00",
+        "lastUpdated": "2026-12-23T04:53:03.169947+00:00",
         "stale": false
       }
     },
@@ -104,7 +104,7 @@
         "pm25": 65.0,
         "aqiCategory": "Moderate",
         "aqiColor": "#f1c40f",
-        "lastUpdated": "2026-12-22T22:45:51.535380+00:00",
+        "lastUpdated": "2026-12-23T04:53:03.169949+00:00",
         "stale": false
       }
     },
@@ -124,7 +124,7 @@
         "pm25": 88.0,
         "aqiCategory": "Moderate",
         "aqiColor": "#f1c40f",
-        "lastUpdated": "2026-12-22T22:45:51.535382+00:00",
+        "lastUpdated": "2026-12-23T04:53:03.169952+00:00",
         "stale": false
       }
     },
@@ -144,7 +144,7 @@
         "pm25": 32.0,
         "aqiCategory": "Satisfactory",
         "aqiColor": "#a2d729",
-        "lastUpdated": "2026-12-22T22:45:51.535385+00:00",
+        "lastUpdated": "2026-12-23T04:53:03.169954+00:00",
         "stale": false
       }
     },
@@ -164,7 +164,7 @@
         "pm25": 54.0,
         "aqiCategory": "Satisfactory",
         "aqiColor": "#a2d729",
-        "lastUpdated": "2026-12-22T22:45:51.535397+00:00",
+        "lastUpdated": "2026-12-23T04:53:03.169967+00:00",
         "stale": false
       }
     },
@@ -184,7 +184,7 @@
         "pm25": 48.0,
         "aqiCategory": "Satisfactory",
         "aqiColor": "#a2d729",
-        "lastUpdated": "2026-12-22T22:45:51.535400+00:00",
+        "lastUpdated": "2026-12-23T04:53:03.169972+00:00",
         "stale": false
       }
     },
@@ -204,7 +204,7 @@
         "pm25": 71.0,
         "aqiCategory": "Moderate",
         "aqiColor": "#f1c40f",
-        "lastUpdated": "2026-12-22T22:45:51.535403+00:00",
+        "lastUpdated": "2026-12-23T04:53:03.169975+00:00",
         "stale": false
       }
     }
